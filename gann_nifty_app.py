@@ -1,4 +1,4 @@
-"""Nifty Gann Square of 9 helper.
+"""Nifty Gann- Square of 9 helper.
 
 Install:  pip install "streamlit>=1.37" yfinance plotly pandas
 Run:      streamlit run gann_nifty_app.py
